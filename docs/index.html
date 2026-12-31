@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crosspress · The news crossword</title>
+<link rel="stylesheet" href="style.css">
+<header><a class="logo" href="./"><i></i>Crosspress</a><a href="https://github.com/radheyashetty/dubdub">View on GitHub ↗</a></header>
+<main>
+<section class="intro"><div><strong>PRACTICE EDITION &nbsp; / &nbsp; 01</strong>
+<h1>The news crossword</h1>
+<p>Eight clues from a fictional day in the news.</p></div>
+<div class="actions"><button id="reset">Reset</button><button id="check">Check grid</button></div></section>
+<div class="game">
+<section>
+<div class="strip"><button id="prev" aria-label="Previous clue">‹</button><span id="active" aria-live="polite"></span><button id="next" aria-label="Next clue">›</button></div>
+<div id="grid" aria-label="Crossword"></div>
+<p id="status" role="status">Select a square and type. Tap again to switch direction.</p>
+</section>
+<section id="clues"></section>
+</div>
+</main>
+<footer>Crosspress &nbsp; / &nbsp; A crossword experiment by Radheya Shetty <a href="https://github.com/radheyashetty/dubdub#readme">How it works ↗</a></footer>
+<script src="puzzle.js"></script><script src="game.js"></script>
+</html>
