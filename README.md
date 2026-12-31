@@ -26,9 +26,21 @@ python -m pytest -q
 
 The offline suite includes five rounds with fictional data and mock responses. It needs no credentials. Mock scores are not evidence of improvement.
 
-## Experimental Gemini training
+## Play a real news day locally
 
-The live adapter is unverified. Use a free-tier project with sufficient quota. Set the environment variable `GEMINI_API_KEY` privately. Keep all news and responses under the ignored `private/` directory. Only use articles you have permission to send to the model.
+Set `GEMINI_API_KEY` in your environment or in a local ignored `.env` file. Use a free-tier project with enough quota. From the repo root run
+
+```sh
+python -m engine.trial 2026-12-21
+```
+
+Open `outputs/trial-2026-12-21/play.html` to play. The same folder contains `practice.json` with solutions, article links and all three plays, and a separate `learning.json` for the trial. The trial starts with fresh priors and never updates the training logs.
+
+The collector reads The Indian Express daily archive directly, without NewsAPI. To test collection without any model calls, run `python -m engine.news 2026-12-21`. It looks for six distinct articles per specialty, requires a matching publication date and free-access flag, and skips short or visibly truncated bodies. It saves partial results on interruption. Publisher metadata can change and these checks cannot guarantee completeness. The current implementation supports this publisher only.
+
+Keep all news and responses under the ignored `private/` directory. The creator receives the full bundle through Gemini. Each player gets its own filtered view. Only use articles you have permission to send to the model. The local game includes answers for checking, so keep it separate from agent inputs.
+
+## Five-round training
 
 For each date supply a JSON array in `private/news/YYYY-MM-DD.json`. Each article needs a title, full body, HTTPS URL, original publication date and topic. Allowed topics are `sports`, `entertainment`, `current_affairs` and `other`. Example shape with fictional content:
 
@@ -46,4 +58,4 @@ The command requests one Hydrogen candidate bank and three Helium plays per date
 
 ## Status
 
-The practice edition, solver, scoring, Bayesian selector and offline training tests are available. Automated news collection, live model verification, frozen evaluation on three unseen dates and the final report remain in progress.
+The practice edition, solver, scoring, Bayesian selector, dated article collection and single-day trial are available. Frozen evaluation on three unseen dates and the final report remain in progress.

@@ -39,6 +39,10 @@ def read(path):
 class Gemini:
     def __init__(self):
         from google import genai
+        from dotenv import load_dotenv
+        load_dotenv(".env")
+        if not os.getenv("GEMINI_API_KEY"):
+            raise ValueError("Set GEMINI_API_KEY in the environment or ignored .env")
         self.client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
         self.next_call = 0
 
@@ -50,6 +54,7 @@ class Gemini:
             return read(cache)
         time.sleep(max(0, self.next_call-time.monotonic()))
         self.next_call = time.monotonic() + 13
+        print("Requesting", model, flush=True)
         reply = self.client.interactions.create(model=model, input=text, store=False)
         raw = reply.output_text.strip().removeprefix("```json").removeprefix("```").removesuffix("```")
         data = json.loads(raw)
@@ -79,9 +84,11 @@ def candidates(articles, entries):
     return bank
 
 
-def run(days, ask, root=Path("private/news"), output=Path("outputs")):
-    if len(days) != 5 or sorted(set(days)) != days:
+def run(days, ask, root=Path("private/news"), output=Path("outputs"), *, trial=False):
+    if len(days) != (1 if trial else 5) or sorted(set(days)) != days:
         raise ValueError("Provide five different dates in increasing order")
+    if trial:
+        output = output / ("trial-" + days[0])
     history, state = [], {}
     for i, day in enumerate(days, 1):
         if date.fromisoformat(day).isoformat() != day:
@@ -95,7 +102,8 @@ def run(days, ask, root=Path("private/news"), output=Path("outputs")):
         bank = candidates(articles, ask("gemini-4-hydrogen", CREATE, articles))
         grids = layouts(bank, seed=i)
         chosen = select(grids, state)
-        puzzle = dict(puzzle_id=f"train-{i}", news_date=day, **chosen)
+        name = "practice" if trial else f"train-{i}"
+        puzzle = dict(puzzle_id=name, news_date=day, **chosen)
         puzzle["plays"] = []
         for who in LIMIT:
             guesses = ask("gemini-helium", GUESS, visible(puzzle, articles, who))
@@ -108,7 +116,7 @@ def run(days, ask, root=Path("private/news"), output=Path("outputs")):
                             differs_from_baseline=chosen != select(grids, {}),
                             scores={p["persona"]: p["words_solved"] for p in puzzle["plays"]},
                             skipped={p["persona"]: 8-len(p["attempts"]) for p in puzzle["plays"]}))
-        save(output / f"train-{i}.json", puzzle)
+        save(output / f"{name}.json", puzzle)
         save(output / "learning.json", history)
         state = updated
     return history
