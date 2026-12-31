@@ -28,6 +28,7 @@ for (let i = 0; i < 81; i++) {
   input.onfocus = () => {
     if (!entries.includes(active)) choose(entries[0], i);
   };
+  input.onclick = () => input.select();
   input.oninput = () => {
     input.value = input.value.toUpperCase().replace(/[^A-Z]/g,"").slice(-1);
     input.classList.remove("bad");

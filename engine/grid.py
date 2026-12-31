@@ -37,7 +37,7 @@ def layouts(bank, seed=0, limit=24, budget=30000):
                         choices.extend([(word, r-i, c, 1, 0), (word, r, c-i, 0, 1)])
         rng.shuffle(choices)
         for word, r, c, dr, dc in choices:
-            if nodes >= budget or len(results) >= limit:
+            if nodes >= budget or len(results) >= cap:
                 return
             nodes += 1
             n = len(word)
@@ -59,13 +59,10 @@ def layouts(bank, seed=0, limit=24, budget=30000):
                 visit(grid | new, placed | {word: (r, c, dr)})
 
     # Restart from different first words to diversify candidate layouts.
-    for trial in range(limit):
+    for _ in range(limit):
         nodes = 0
         cap = len(results) + 1
-        previous = limit
-        limit = cap
         visit({}, {})
-        limit = previous
     if not results:
         raise ValueError("No legal layout found within the search budget")
     return results
