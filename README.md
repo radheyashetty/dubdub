@@ -7,8 +7,8 @@ A news crossword experiment for three readers. The goal is for each reader to so
 ## How it works
 
 1. A creator extracts candidate answers and clues from a dated article bundle. Local checks reject missing evidence and clues containing the answer.
-2. A backtracking solver builds connected 9×9 layouts. Each added word must cross an existing word without creating accidental runs.
-3. The creator ranks layouts by expected squared distance from the target. A dynamic program tracks solved count and consecutive misses, assuming independent guesses in easiest-first order.
+2. A backtracking solver searches for 320 connected 9×9 layouts. Each added word must cross an existing word without creating accidental runs. The creator first minimises a diversity penalty. It prefers eight sources, three or more styles, at least two clues per specialty, three or more common words, at most two personal names and at most one blank. Style and answer categories are model estimates.
+3. Among layouts tied on diversity, the creator ranks by expected squared distance from the target. A dynamic program tracks solved count and consecutive misses, assuming independent guesses in easiest-first order.
 4. Each player sees a blank grid, clues, headlines and only the full stories in their specialty. The referee filters guesses against solved crossings. Three, four and six consecutive misses end play for the sports, entertainment and current affairs readers respectively.
 5. After all three plays, the creator updates four Beta(2, 2) success estimates grouped by article access and whether the headline names the answer. Unattempted clues contribute no evidence. These estimates affect the next layout selection.
 
@@ -55,6 +55,12 @@ python -m engine.run 2026-11-01 2026-11-02 2026-11-03 2026-11-04 2026-11-05
 ```
 
 The command requests one Hydrogen candidate bank and three Helium plays per date on a clean run. It reuses identical model requests from `private/cache/` and writes `outputs/train-1.json` through `train-5.json` plus `outputs/learning.json`. Keep outputs from separate experiments in separate folders before rerunning.
+
+## Evaluate the training run
+
+After five rounds, generate a local report and playable grids with `python -m engine.scorecard`. Open `outputs/scorecard.html`. The accompanying `outputs/improvement.md` shows scores, forecasts made before each update and changes in estimated solve probabilities.
+
+For an optional same-day comparison, keep the cache and news bundles, run `python -m engine.compare`, then rerun `python -m engine.scorecard`. The comparison reranks each original candidate set with the initial probabilities. Identical inputs reuse the original attempt log. Changed grids cost three more player requests per date. A comparison across training days measures the online policy at each round, not a frozen final policy on unseen dates.
 
 ## Status
 

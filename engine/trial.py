@@ -7,8 +7,9 @@ from .news import collect
 from .run import Gemini, read, run
 
 
-def export(folder):
-    puzzle = read(folder / "practice.json")
+def export(folder, stem="practice"):
+    puzzle = read(folder / (stem + ".json"))
+    page = "play.html" if stem == "practice" else stem + ".html"
     docs = Path(__file__).resolve().parents[1] / "docs"
     def asset(name):
         return (docs / name).read_text(encoding="utf8")
@@ -21,7 +22,7 @@ def export(folder):
         f'target="_blank" rel="noreferrer">{escape(w["source"]["title"])}</a></li>'
         for w in puzzle["words"])
     html = (asset("index.html")
-            .replace('href="./"', 'href="play.html"')
+            .replace('href="./"', f'href="{page}"')
             .replace("PRACTICE EDITION &nbsp; / &nbsp; 01", "NEWS EDITION &nbsp; / &nbsp; " + puzzle["news_date"])
             .replace("Eight clues from a fictional day in the news.", "Eight clues from The Indian Express.")
             .replace("</main>", '<details><summary>Read the stories (spoilers)</summary><ul>'
@@ -29,7 +30,7 @@ def export(folder):
             .replace('<link rel="stylesheet" href="style.css">', "<style>"+asset("style.css")+"</style>")
             .replace('<script src="puzzle.js"></script>', "<script>const puzzle = "+data+";</script>")
             .replace('<script src="game.js"></script>', "<script>"+asset("game.js")+"</script>"))
-    (folder / "play.html").write_text(html, encoding="utf8")
+    (folder / page).write_text(html, encoding="utf8")
 
 
 def main(day):

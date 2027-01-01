@@ -74,3 +74,12 @@ def test_training(tmp_path):
         def observations(state):
             return sum(sum(v)-4 for v in state.values())
         assert observations(entry["after"]) - observations(entry["before"]) == count
+    from engine.scorecard import scorecard
+    from engine.compare import compare
+    paired = [pair for entry in log for pair in compare(entry, mock, tmp_path, tmp_path)]
+    assert len(paired) == 15
+    assert all(pair["identical"] for pair in paired[:3])
+    save(tmp_path / "comparison.json", paired)
+    scorecard(tmp_path)
+    assert "Same-day comparison" in (tmp_path / "improvement.md").read_text(encoding="utf8")
+    assert (tmp_path / "train-5.html").exists()

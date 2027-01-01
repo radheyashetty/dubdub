@@ -1,5 +1,5 @@
 """Fixed player, answer-key referee and adaptive layout selection."""
-from collections import defaultdict
+from collections import Counter, defaultdict
 import re
 
 LIMIT = {"sports_fan": 3, "entertainment_fan": 4, "current_affairs_fan": 6}
@@ -84,6 +84,40 @@ def loss(probs, limit):
     return sum(mass * distance(s)**2 for (s, _), mass in states.items())
 
 
+def evaluate(puzzle, state):
+    """Score forecasts using the policy frozen before this round."""
+    words = {w["id"]: w for w in puzzle["words"]}
+    errors, gaps = [], []
+    for result in puzzle["plays"]:
+        gaps.append(distance(result["words_solved"]))
+        for move in result["attempts"]:
+            word = words[move["word"]]
+            a, b = state.get(group(word, result["persona"]), (2, 2))
+            errors.append((a/(a+b) - (move["guess"] == word["answer"]))**2)
+    return dict(hits=gaps.count(0), total_distance=sum(gaps), attempts=len(errors),
+                brier=sum(errors)/len(errors), initial_brier=0.25)
+
+
+def mix(layout):
+    words = layout["words"]
+    return dict(topics=dict(Counter(w["topic"] for w in words)),
+                styles=dict(Counter(w.get("style", "unknown") for w in words)),
+                kinds=dict(Counter(w.get("kind", "unknown") for w in words)),
+                sources=len({w["source"]["url"] for w in words}),
+                in_headlines=sum(group(w, "").endswith("_named") for w in words))
+
+
+def diversity_penalty(layout):
+    stats = mix(layout)
+    styles, kinds = stats["styles"], stats["kinds"]
+    return (8-stats["sources"] + max(0, 3-len(styles))
+            + max(0, styles.get("blank", 0)-1)
+            + max(0, kinds.get("person", 0)-2)
+            + max(0, 3-kinds.get("common", 0))
+            + sum(max(0, 2-stats["topics"].get(t, 0))
+                  for t in ("sports", "entertainment", "current_affairs")))
+
+
 def select(layouts, state):
     def rank(layout):
         words = layout["words"]
@@ -91,7 +125,7 @@ def select(layouts, state):
         for who, limit in LIMIT.items():
             counts = [state.get(group(w, who), [2, 2]) for w in words]
             cost += loss([a/(a+b) for a, b in counts], limit)
-        return (round(cost, 9), -len({w["topic"] for w in words}),
+        return (diversity_penalty(layout), round(cost, 9), -len({w["topic"] for w in words}),
                 -len({w["source"]["url"] for w in words}),
                 -sum(len(w["answer"]) for w in words))
     return min(layouts, key=rank)
