@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "V####R###",
+    "E##STOKES",
+    "R####H###",
+    "V##F#I#D#",
+    "EXPORT#U#",
+    "N##R###B#",
+    "T#BENGAL#",
+    "A##X###I#",
+    "#####BOND"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "VERVENTA",
+      "clue": "Holdings company retaining its board nominee despite the Japanese suitor's demands",
+      "topic": "current_affairs",
+      "source": {
+        "title": "YES Bank deal: SMBC seeks control over all non-independent directors, RBI rule relaxation",
+        "published_date": "2027-01-01",
+        "url": "https://indianexpress.com/article/business/yes-bank-open-offer-smbc-push-for-board-majority-rs-22-10-price-spark-governance-concerns-11029723/"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "ROHIT",
+      "clue": "Indian opener preparing to play his milestone game at Eden Gardens",
+      "topic": "sports",
+      "source": {
+        "title": "Rohit returns to Eden to complete a love story",
+        "published_date": "2027-01-01",
+        "url": "https://indianexpress.com/article/sports/cricket/rohit-sharma-300th-odi-eden-gardens-india-vs-zimbabwe-2027-world-cup-11029734/"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 2,
+      "col": 4,
+      "direction": "across",
+      "answer": "STOKES",
+      "clue": "Kolkata Knight Riders skipper defending rival league spending on overseas stars",
+      "topic": "sports",
+      "source": {
+        "title": "‘To pull them away from IPL…’: Why Ben Stokes doesn’t mind PSL’s ‘poach’ approach",
+        "published_date": "2027-01-01",
+        "url": "https://indianexpress.com/article/sports/cricket/ben-stokes-backs-psl-overseas-player-salaries-compete-with-ipl-11029428/"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 4,
+      "col": 4,
+      "direction": "down",
+      "answer": "FOREX",
+      "clue": "Currency reserves boosted through a special central bank swap facility",
+      "topic": "current_affairs",
+      "source": {
+        "title": "RBI swap scheme draws $166.88 bn in forex inflows, FCNR(B) deposits contribute 80%",
+        "published_date": "2027-01-01",
+        "url": "https://indianexpress.com/article/business/rbi-swap-scheme-draws-billion-in-forex-inflows-fcnrb-deposits-contribute-80-11029733/"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 8,
+      "direction": "down",
+      "answer": "DUBLIN",
+      "clue": "Location where the actor reportedly met Iulia while shooting Ek Tha Tiger",
+      "topic": "entertainment",
+      "source": {
+        "title": "Salman Khan’s New Year photo with mystery woman sparks fresh romance rumours",
+        "published_date": "2027-01-01",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khans-new-year-photo-with-mystery-woman-sparks-fresh-romance-rumours-11029566/"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 5,
+      "col": 1,
+      "direction": "across",
+      "answer": "EXPORT",
+      "clue": "Outward trade sector awaiting a revamped tax-remission scheme for smaller firms",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India’s export incentives could see overhaul to give small firms a bigger share",
+        "published_date": "2027-01-01",
+        "url": "https://indianexpress.com/article/business/government-export-incentive-schemes-fiscal-compliance-flaws-11029046/"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 3,
+      "direction": "across",
+      "answer": "BENGAL",
+      "clue": "State whose ruling national party unit is split over former Trinamool legislators",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trinamool rebel MPs voted with BJP, now push for ministry. Bengal BJP split",
+        "published_date": "2027-01-01",
+        "url": "https://indianexpress.com/article/political-pulse/friends-in-delhi-not-so-in-bengal-the-curious-case-of-bjp-ncpi-relationship-11028829/"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 6,
+      "direction": "across",
+      "answer": "BOND",
+      "clue": "Iconic British spy to be directed by Denis Villeneuve with a new actor",
+      "topic": "entertainment",
+      "source": {
+        "title": "Denis Villeneuve on directing Robert Pattinson’s James Bond film: ‘Won’t bring me awards or glory’",
+        "published_date": "2027-01-01",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/denis-villeneuve-on-directing-james-bond-film-starring-robert-pattinson-11029516/"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "words_solved": 4,
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "BETTER"
+        },
+        {
+          "word": "2D",
+          "guess": "KNOCK"
+        },
+        {
+          "word": "7A",
+          "guess": "BENGAL"
+        },
+        {
+          "word": "6A",
+          "guess": "EXPORT"
+        },
+        {
+          "word": "8A",
+          "guess": "BOND"
+        },
+        {
+          "word": "4D",
+          "guess": "FOREX"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "words_solved": 4,
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "DUBLIN"
+        },
+        {
+          "word": "7A",
+          "guess": "BENGAL"
+        },
+        {
+          "word": "2D",
+          "guess": "STORY"
+        },
+        {
+          "word": "6A",
+          "guess": "EXPORT"
+        },
+        {
+          "word": "8A",
+          "guess": "WANT"
+        },
+        {
+          "word": "4D",
+          "guess": "FOREX"
+        },
+        {
+          "word": "3A",
+          "guess": "SANITY"
+        },
+        {
+          "word": "1D",
+          "guess": "VIOLENCE"
+        }
+      ],
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "words_solved": 2,
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "FISCAL"
+        },
+        {
+          "word": "4D",
+          "guess": "BANKS"
+        },
+        {
+          "word": "2D",
+          "guess": "STORY"
+        },
+        {
+          "word": "7A",
+          "guess": "BENGAL"
+        },
+        {
+          "word": "8A",
+          "guess": "BOND"
+        },
+        {
+          "word": "1D",
+          "guess": "ARTICLES"
+        },
+        {
+          "word": "3A",
+          "guess": "FRIDAY"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "initial": [
+    {
+      "day": "2026-12-24",
+      "puzzle_id": "control-1",
+      "requested": 1,
+      "details": [
+        "5A"
+      ],
+      "scores": {
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 4
+      },
+      "hits": 2,
+      "gap": 0.3333333333333333,
+      "same_grid": true,
+      "paired_with": "train-1"
+    },
+    {
+      "day": "2026-12-25",
+      "puzzle_id": "control-2",
+      "requested": 1,
+      "details": [
+        "8A"
+      ],
+      "scores": {
+        "sports_fan": 0,
+        "entertainment_fan": 2,
+        "current_affairs_fan": 0
+      },
+      "hits": 0,
+      "gap": 4.333333333333333,
+      "same_grid": true,
+      "paired_with": "train-2"
+    },
+    {
+      "day": "2026-12-26",
+      "puzzle_id": "control-3",
+      "requested": 1,
+      "details": [
+        "1D"
+      ],
+      "scores": {
+        "sports_fan": 5,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 4
+      },
+      "hits": 1,
+      "gap": 0.6666666666666666,
+      "same_grid": false,
+      "paired_with": "train-3"
+    },
+    {
+      "day": "2026-12-27",
+      "puzzle_id": "control-4",
+      "requested": 1,
+      "details": [
+        "5D",
+        "6D"
+      ],
+      "scores": {
+        "sports_fan": 1,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 3
+      },
+      "hits": 1,
+      "gap": 2.0,
+      "same_grid": true,
+      "paired_with": "train-4"
+    },
+    {
+      "day": "2026-12-28",
+      "puzzle_id": "control-5",
+      "requested": 1,
+      "details": [
+        "5D"
+      ],
+      "scores": {
+        "sports_fan": 4,
+        "entertainment_fan": 3,
+        "current_affairs_fan": 4
+      },
+      "hits": 0,
+      "gap": 1.3333333333333333,
+      "same_grid": true,
+      "paired_with": "train-5"
+    },
+    {
+      "day": "2026-12-29",
+      "puzzle_id": "control-6",
+      "requested": 1,
+      "details": [
+        "7A"
+      ],
+      "scores": {
+        "sports_fan": 2,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
+      },
+      "hits": 2,
+      "gap": 1.0,
+      "same_grid": true,
+      "paired_with": "final-1"
+    },
+    {
+      "day": "2026-12-30",
+      "puzzle_id": "control-7",
+      "requested": 1,
+      "details": [
+        "2D",
+        "4D",
+        "5D",
+        "7A"
+      ],
+      "scores": {
+        "sports_fan": 5,
+        "entertainment_fan": 3,
+        "current_affairs_fan": 3
+      },
+      "hits": 1,
+      "gap": 1.3333333333333333,
+      "paired_with": "final-2",
+      "same_grid": true
+    },
+    {
+      "day": "2027-01-01",
+      "puzzle_id": "control-8",
+      "requested": 1,
+      "details": [
+        "1D",
+        "5D"
+      ],
+      "scores": {
+        "sports_fan": 4,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 2
+      },
+      "hits": 0,
+      "gap": 1.6666666666666667,
+      "same_grid": true,
+      "paired_with": "final-3"
+    }
+  ],
+  "learned": [
+    {
+      "day": "2026-12-24",
+      "puzzle_id": "train-1",
+      "requested": 1,
+      "details": [
+        "5A"
+      ],
+      "scores": {
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 4
+      },
+      "hits": 2,
+      "gap": 0.3333333333333333,
+      "next_details": 0
+    },
+    {
+      "day": "2026-12-25",
+      "puzzle_id": "train-2",
+      "requested": 0,
+      "details": [
+        "8A"
+      ],
+      "scores": {
+        "sports_fan": 0,
+        "entertainment_fan": 2,
+        "current_affairs_fan": 0
+      },
+      "hits": 0,
+      "gap": 4.333333333333333,
+      "next_details": 0
+    },
+    {
+      "day": "2026-12-26",
+      "puzzle_id": "train-3",
+      "requested": 0,
+      "details": [],
+      "scores": {
+        "sports_fan": 5,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 5
+      },
+      "hits": 3,
+      "gap": 0.0,
+      "next_details": 0
+    },
+    {
+      "day": "2026-12-27",
+      "puzzle_id": "train-4",
+      "requested": 0,
+      "details": [
+        "5D",
+        "6D"
+      ],
+      "scores": {
+        "sports_fan": 1,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 3
+      },
+      "hits": 1,
+      "gap": 2.0,
+      "next_details": 0
+    },
+    {
+      "day": "2026-12-28",
+      "puzzle_id": "train-5",
+      "requested": 0,
+      "details": [
+        "5D"
+      ],
+      "scores": {
+        "sports_fan": 4,
+        "entertainment_fan": 3,
+        "current_affairs_fan": 4
+      },
+      "hits": 0,
+      "gap": 1.3333333333333333,
+      "next_details": 0
+    },
+    {
+      "day": "2026-12-29",
+      "puzzle_id": "final-1",
+      "requested": 0,
+      "details": [
+        "7A"
+      ],
+      "scores": {
+        "sports_fan": 2,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
+      },
+      "hits": 2,
+      "gap": 1.0
+    },
+    {
+      "day": "2026-12-30",
+      "puzzle_id": "final-2",
+      "requested": 0,
+      "details": [
+        "2D",
+        "4D",
+        "5D",
+        "7A"
+      ],
+      "scores": {
+        "sports_fan": 5,
+        "entertainment_fan": 3,
+        "current_affairs_fan": 3
+      },
+      "hits": 1,
+      "gap": 1.3333333333333333
+    },
+    {
+      "day": "2027-01-01",
+      "puzzle_id": "final-3",
+      "requested": 0,
+      "details": [
+        "1D",
+        "5D"
+      ],
+      "scores": {
+        "sports_fan": 4,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 2
+      },
+      "hits": 0,
+      "gap": 1.6666666666666667
+    }
+  ]
+}

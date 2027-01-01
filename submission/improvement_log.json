@@ -1,0 +1,81 @@
+[
+  {
+    "day": "2026-12-24",
+    "puzzle_id": "train-1",
+    "requested": 1,
+    "details": [
+      "5A"
+    ],
+    "scores": {
+      "sports_fan": 6,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 4
+    },
+    "hits": 2,
+    "gap": 0.3333333333333333,
+    "next_details": 0
+  },
+  {
+    "day": "2026-12-25",
+    "puzzle_id": "train-2",
+    "requested": 0,
+    "details": [
+      "8A"
+    ],
+    "scores": {
+      "sports_fan": 0,
+      "entertainment_fan": 2,
+      "current_affairs_fan": 0
+    },
+    "hits": 0,
+    "gap": 4.333333333333333,
+    "next_details": 0
+  },
+  {
+    "day": "2026-12-26",
+    "puzzle_id": "train-3",
+    "requested": 0,
+    "details": [],
+    "scores": {
+      "sports_fan": 5,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
+    },
+    "hits": 3,
+    "gap": 0.0,
+    "next_details": 0
+  },
+  {
+    "day": "2026-12-27",
+    "puzzle_id": "train-4",
+    "requested": 0,
+    "details": [
+      "5D",
+      "6D"
+    ],
+    "scores": {
+      "sports_fan": 1,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 3
+    },
+    "hits": 1,
+    "gap": 2.0,
+    "next_details": 0
+  },
+  {
+    "day": "2026-12-28",
+    "puzzle_id": "train-5",
+    "requested": 0,
+    "details": [
+      "5D"
+    ],
+    "scores": {
+      "sports_fan": 4,
+      "entertainment_fan": 3,
+      "current_affairs_fan": 4
+    },
+    "hits": 0,
+    "gap": 1.3333333333333333,
+    "next_details": 0
+  }
+]

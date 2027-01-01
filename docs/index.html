@@ -4,21 +4,40 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Crosspress · The news crossword</title>
 <link rel="stylesheet" href="style.css">
-<header><a class="logo" href="./"><i></i>Crosspress</a><a href="https://github.com/radheyashetty/dubdub">View on GitHub ↗</a></header>
+<header><a class="logo" href="./"><i></i>Crosspress</a><nav><a href="#results">Results</a><a href="#method">Method</a><a href="https://github.com/radheyashetty/dubdub">GitHub ↗</a></nav></header>
 <main>
-<section class="intro"><div><strong>PRACTICE EDITION &nbsp; / &nbsp; 01</strong>
+<section class="intro"><div><strong>THE ARCHIVE &nbsp; / &nbsp; 9 × 9</strong>
 <h1>The news crossword</h1>
-<p>Eight clues from a fictional day in the news.</p></div>
-<div class="actions"><button id="reset">Reset</button><button id="check">Check grid</button></div></section>
+<p>Eight stories from The Indian Express. One connected grid.</p></div>
+<nav id="dates" aria-label="Choose an edition"></nav></section>
 <div class="game">
 <section>
 <div class="strip"><button id="prev" aria-label="Previous clue">‹</button><span id="active" aria-live="polite"></span><button id="next" aria-label="Next clue">›</button></div>
 <div id="grid" aria-label="Crossword"></div>
+<div class="tools"><time id="timer">00:00</time><div class="actions"><button id="reset">Reset</button><button id="hint">Hint</button><button id="check">Check grid</button></div></div>
 <p id="status" role="status">Select a square and type. Tap again to switch direction.</p>
 </section>
 <section id="clues"></section>
 </div>
+<details><summary>Read the source stories (spoilers)</summary><ol id="sources"></ol></details>
+<section class="block" id="watch"><strong>RECORDED PLAY</strong><h2>Watch a reader solve</h2>
+<p>Pick a reader and step through their guesses. Your own grid stays intact.</p>
+<div class="replay"><div id="mini" aria-hidden="true"></div><div>
+<select id="reader" aria-label="Reader"></select>
+<p id="move" aria-live="polite"></p><p id="tally"></p>
+<div class="actions"><button id="back">Back</button><button id="auto">Play</button><button id="forward">Next</button></div>
+</div></div></section>
+<section class="block" id="results"><strong>THE EXPERIMENT</strong><h2>Did difficulty improve?</h2>
+<p id="finding"></p>
+<div class="scroll"><table><thead><tr><th>News date</th><th>Sports</th><th>Arts</th><th>Affairs</th><th>Detail clues</th></tr></thead><tbody id="scores"></tbody></table></div>
+<p>Green marks the target of five or six correct. The last three rows use a frozen creator.</p>
+</section>
+<section class="block" id="method"><strong>HOW IT WORKS</strong><h2>From news to clues</h2>
+<div class="columns"><article><h3>01 &nbsp; Read</h3>Gemini proposes headline clues and clues about details inside each article. Python checks answer evidence and searches for connected layouts.</article>
+<article><h3>02 &nbsp; Play</h3>Each reader gets all headlines and full stories in one specialty. Correct guesses reveal letters. Three, four or six consecutive misses end play.</article>
+<article><h3>03 &nbsp; Learn</h3>After all three plays, scores above six push the creator toward more article details. Scores below five push it toward easier clues. After five rounds, learning stops.</article></div>
+</section>
 </main>
 <footer>Crosspress &nbsp; / &nbsp; A crossword experiment by Radheya Shetty <a href="https://github.com/radheyashetty/dubdub#readme">How it works ↗</a></footer>
-<script src="puzzle.js"></script><script src="game.js"></script>
+<script src="editions.js"></script><script src="archive.js"></script><script src="game.js"></script><script src="reader.js"></script>
 </html>

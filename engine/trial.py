@@ -21,7 +21,7 @@ def export(folder, stem="practice"):
         f'<li>{escape(w["id"])} · <a href="{escape(w["source"]["url"])}" '
         f'target="_blank" rel="noreferrer">{escape(w["source"]["title"])}</a></li>'
         for w in puzzle["words"])
-    html = (asset("index.html")
+    html = (asset("practice.html")
             .replace('href="./"', f'href="{page}"')
             .replace("PRACTICE EDITION &nbsp; / &nbsp; 01", "NEWS EDITION &nbsp; / &nbsp; " + puzzle["news_date"])
             .replace("Eight clues from a fictional day in the news.", "Eight clues from The Indian Express.")

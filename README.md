@@ -2,7 +2,56 @@
 
 [Play the practice crossword](https://radheyashetty.github.io/dubdub/) · [Python engine](engine) · [Tests](tests)
 
-A news crossword experiment for three readers. The goal is for each reader to solve five or six of eight clues. The public practice edition uses fictional clues and runs entirely in the browser. It never calls Gemini.
+A news crossword experiment for three readers. The goal is for each reader to solve five or six of eight clues. The public website runs entirely in your browser. Its puzzles and replays come from recorded agent runs.
+
+## Start here · submission version
+
+Play the [three news editions](https://radheyashetty.github.io/dubdub/) and review the [files for submission](submission). The page includes recorded attempts with a crossing-letter replay, source links, a timer and a score table. To view it offline, open `docs/index.html` in a browser. No account is needed.
+
+To run the agents from scratch use Python 3.11+ in a virtual environment. Set `GEMINI_API_KEY` in an ignored local `.env` file. Install dependencies and run the training loop from the project root.
+
+```sh
+python -m pip install -r requirements.txt
+python -m pytest -q
+python -m engine.edition train
+```
+
+That last command collects five news days, creates the candidate banks and plays all five rounds without manual edits. Run `python -m engine.edition final` to evaluate the frozen policy on three more dates. Alternatively, `python -m engine.edition all` runs both stages in one command.
+
+The collector uses The Indian Express daily archive and reads publicly accessible article bodies and original timestamps. It skips short, visibly truncated, inaccessible and mismatched articles. It needs six usable stories per specialty per day. Source availability and model outputs can change. Use only content you have permission to process. The raw text, model cache and keys stay outside Git. Identical calls reuse saved results. A clean run may yield different grids. Repeating the command after an interruption reconstructs the policy from cached responses.
+
+### What the revised creator learns
+
+Gemini Hydrogen proposes a headline or definition clue and a more specific detail clue per story. Requests batch dates for efficiency, but each answer must be present in the body of its own indexed story. The creator rejects answer leakage and treats headline answers as easy. Python searches up to 450 connected layouts, penalising duplicate stories, uneven topic coverage, excessive names and deviations from the requested number of detail clues.
+
+The first request is one detail clue. For every reader scoring above six add the excess. Below five subtract the shortfall. Divide that total by two, round away from zero and add it to the actual number of details, bounded to 0–7. The factor of two reflects two readers who see only the headline for a given article. No feedback from generation, human intervention or final scores updates the rule. The log records both the request and the actual clue mix. The final three puzzles share one frozen setting.
+
+The submitted run uses a single fixed local player for all three personas. It ranks permitted headlines and 85-word article windows by inverse-frequency term overlap. A pinned [DistilBERT question-answering model](https://huggingface.co/distilbert/distilbert-base-cased-distilled-squad) scores single-word answers of the right length in the top five passages. Each request starts with a blank grid and a fresh search index. The model gets no answer key, target, training history, or source mapping. It cannot invent a candidate outside the permitted news. The referee filters guesses against crossings and stops at 3/4/6 consecutive misses. This reader sometimes selects a related word with the wrong meaning.
+
+A clean run requests two Hydrogen calls for the training banks and two for the evaluation banks. DistilBERT downloads on first use and runs locally on CPU. The banks can be prepared ahead in separate stateless requests. The selection policy sees each training day in sequence and accesses the final banks only after it freezes. Keep the same private cache to reproduce the same results. Run `python -m engine.control` after evaluation to replay the same dates with the initial one-detail request throughout.
+
+The first all-Gemini experiment below and a later interrupted Gemini-player trial are separate development runs. Free-tier delays led to a complete restart with the pinned local reader. Their scores never enter this run. Only the recorded files are required to review the submission.
+
+Editorial review found a duplicated article and one clue containing another answer on December 30. The released selector requires eight distinct links, rejects cross-clue spoilers, and excludes headlines referring to sexual assault. It uses the same filters across training and evaluation. The final dates never update the policy. The editorial rerun means this is not an untouched blind benchmark.
+
+### Export and validate
+
+Pass the path to the assignment's original checker. It is not redistributed here.
+
+```sh
+python -m engine.control
+python -m engine.publish /path/to/check_puzzle.py
+python -m pip install reportlab
+python -m engine.brief
+```
+
+The exporter verifies all eight playsheets, writes the three final puzzle files and improvement logs under `submission/`, and updates the website data. Training, private inputs and raw model replies should never be used as player inputs for the final evaluation.
+
+---
+
+## Earlier experiment
+
+The following commands reproduce the initial Bayesian approach. All 15 plays scored eight. The creator estimated success more accurately but never reached the target, which motivated the detail-count approach above. This experiment used Helium for all readers. The change in models prevents attributing the entire difference between experiments to a change in clues.
 
 ## How it works
 
@@ -16,7 +65,7 @@ The model ranks candidate guesses once per puzzle. The player cannot invent a ne
 
 ## Try it locally
 
-Open [docs/index.html](docs/index.html) in a browser. To rebuild the practice grid and run the offline tests, use Python 3.11+ from the repository root.
+Open [docs/practice.html](docs/practice.html) in a browser for the fictional practice grid. To rebuild it and run the offline tests, use Python 3.11+ from the repository root.
 
 ```sh
 python -m pip install -r requirements.txt
@@ -60,8 +109,4 @@ The command requests one Hydrogen candidate bank and three Helium plays per date
 
 After five rounds, generate a local report and playable grids with `python -m engine.scorecard`. Open `outputs/scorecard.html`. The accompanying `outputs/improvement.md` shows scores, forecasts made before each update and changes in estimated solve probabilities.
 
-For an optional same-day comparison, keep the cache and news bundles, run `python -m engine.compare`, then rerun `python -m engine.scorecard`. The comparison reranks each original candidate set with the initial probabilities. Identical inputs reuse the original attempt log. Changed grids cost three more player requests per date. A comparison across training days measures the online policy at each round, not a frozen final policy on unseen dates.
-
-## Status
-
-The practice edition, solver, scoring, Bayesian selector, dated article collection and single-day trial are available. Frozen evaluation on three unseen dates and the final report remain in progress.
+For an optional same-day comparison, keep the cache and news bundles, run `python -m engine.compare`, then rerun `python -m engine.scorecard`. The comparison reranks each original candidate set with the initial probabilities. Identical inputs reuse the original attempt log. Changed grids cost three more player requests per date.

@@ -3,3 +3,5 @@ pytest>=8,<10
 requests>=2.32,<3
 beautifulsoup4>=4.12,<5
 python-dotenv>=1,<2
+torch>=2.6,<3
+transformers==5.16.1

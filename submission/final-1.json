@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "##SALMAN#",
+    "##W######",
+    "##I######",
+    "MANIPUR#W",
+    "##G#R#A#A",
+    "###BASTAR",
+    "####N#H#S",
+    "###KALOTI",
+    "####V#D##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 3,
+      "direction": "across",
+      "answer": "SALMAN",
+      "clue": "Bollywood superstar who won Maine Pyar Kiya after initially failing his first screen test",
+      "topic": "entertainment",
+      "source": {
+        "title": "Was Piyush Mishra offered Salman Khan’s role in Maine Pyar Kiya? Actor says ‘it is half true’",
+        "published_date": "2026-12-29",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/was-piyush-mishra-offered-salman-khans-role-in-maine-pyar-kiya-actor-says-it-is-half-true-11025694/"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "SWING",
+      "clue": "Sideways ball movement Gujarat pacer Arzan Nagwaswalla fought to regain after elbow surgery",
+      "topic": "sports",
+      "source": {
+        "title": "Arzan Nagwaswalla lost his swing to injury. Now, he takes first fifer since 2023",
+        "published_date": "2026-12-29",
+        "url": "https://indianexpress.com/article/sports/cricket/arzan-nagwaswalla-lost-swing-injury-first-fifer-2023-11026067/"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "MANIPUR",
+      "clue": "State gearing up for assembly polls where Biren Singh was named campaign chairman",
+      "topic": "current_affairs",
+      "source": {
+        "title": "In Manipur rejig before polls, BJP names new chief; Biren Singh back on centre stage",
+        "published_date": "2026-12-29",
+        "url": "https://indianexpress.com/article/political-pulse/manipur-bjp-chief-sapam-ranjan-singh-biren-11026016/"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 4,
+      "col": 5,
+      "direction": "down",
+      "answer": "PRANAV",
+      "clue": "Chennai grandmaster who outpaced Praggnanandhaa to become India's newest World Rapid champion",
+      "topic": "sports",
+      "source": {
+        "title": "Pranav Venkatesh: the making of India’s new World Rapid chess champion",
+        "published_date": "2026-12-29",
+        "url": "https://indianexpress.com/article/sports/chess/pranav-venkatesh-the-making-of-indias-new-world-rapid-chess-champion-11026030/"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 4,
+      "col": 7,
+      "direction": "down",
+      "answer": "RATHOD",
+      "clue": "Vidarbha batter whose composed century against Tamil Nadu sealed top spot in his group",
+      "topic": "sports",
+      "source": {
+        "title": "Staying stable, tweak in stance: How Yash Rathod cracked white-ball code",
+        "published_date": "2026-12-29",
+        "url": "https://indianexpress.com/article/sports/cricket/yash-rathod-cracks-white-ball-code-stable-tweak-stance-vidarbha-11026027/"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 9,
+      "direction": "down",
+      "answer": "WARSI",
+      "clue": "Actor praising King as a visual spectacle while defending Shah Rukh Khan amid backlash",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘There cannot be another SRK,’ says Arshad Warsi amid row over King’s Durga Puja scene",
+        "published_date": "2026-12-29",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/there-cannot-be-another-shah-rukh-khan-says-king-actor-arshad-warsi-11025816/"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 4,
+      "direction": "across",
+      "answer": "BASTAR",
+      "clue": "Tribal-dominated Chhattisgarh region where the ruling party swept every Nagar Panchayat contest",
+      "topic": "current_affairs",
+      "source": {
+        "title": "In Chhattisgarh civic polls, a mixed bag: BJP sweeps Bastar, Congress holds out in towns",
+        "published_date": "2026-12-29",
+        "url": "https://indianexpress.com/article/political-pulse/chhattisgarh-civic-poll-results-2026-bjp-congress-bastar-nagar-panchayat-11025799/"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 8,
+      "col": 4,
+      "direction": "across",
+      "answer": "KALOTI",
+      "clue": "Charity Commissioner who warned of legal action if the trusts miss January's settlement deadline",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tata Trusts row: Charity Commissioner relaxes curbs on SRTT, allows meeting to appoint 3 new trustees",
+        "published_date": "2026-12-29",
+        "url": "https://indianexpress.com/article/business/tata-trusts-governance-dispute-noel-tata-11026005/"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "words_solved": 2,
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "BARODA"
+        },
+        {
+          "word": "1A",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "2A",
+          "guess": "MANIPUR"
+        },
+        {
+          "word": "5D",
+          "guess": "FILED"
+        },
+        {
+          "word": "3D",
+          "guess": "PIECES"
+        },
+        {
+          "word": "7A",
+          "guess": "ALLOWS"
+        }
+      ],
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "words_solved": 5,
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "PRANAV"
+        },
+        {
+          "word": "1A",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "2A",
+          "guess": "MANIPUR"
+        },
+        {
+          "word": "5D",
+          "guess": "MUSIC"
+        },
+        {
+          "word": "1D",
+          "guess": "SWING"
+        },
+        {
+          "word": "6A",
+          "guess": "BASTAR"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "words_solved": 5,
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "PRANAV"
+        },
+        {
+          "word": "1A",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "5D",
+          "guess": "FILED"
+        },
+        {
+          "word": "7A",
+          "guess": "KALOTI"
+        },
+        {
+          "word": "1D",
+          "guess": "SWING"
+        },
+        {
+          "word": "6A",
+          "guess": "BASTAR"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false
+    }
+  ]
+}
