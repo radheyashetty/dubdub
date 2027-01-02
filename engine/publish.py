@@ -60,7 +60,7 @@ def export(checker, root=ROOT):
         shutil.copyfile(path, target / path.name)
     save(target / "improvement_log.json", log)
     lines = ["# Crosspress improvement log",
-             "Five training days · recorded Gemini plays",
+             "Five training days · Gemini Hydrogen clue generation · fixed DistilBERT player",
              "Each clue marked as a detail asks about information from inside an article. "
              "The creator starts with one such clue. It adds the signed differences outside "
              "the 5–6 band, divides by two, rounds away from zero and adds that change to "
@@ -68,8 +68,8 @@ def export(checker, root=ROOT):
     for i, r in enumerate(log, 1):
         scores = " · ".join(f'{who.replace("_"," ")} {n}/8' for who,n in r["scores"].items())
         lines += [f'## Round {i} · {r["day"]}', scores,
-                  f'Requested {r["requested"]} details, placed {len(r["details"])} '
-                  f'({", ".join(r["details"]) or "none"}). Next request {r["next_details"]} of 8.']
+                  f'Detail clues requested {r["requested"]}/8 · placed {len(r["details"])}/8 '
+                  f'({", ".join(r["details"]) or "none"}) · next request {r["next_details"]}/8.']
     lines += [f"## Frozen evaluation · {budget} detail clues requested per puzzle",
               "The creator received no further updates."]
     for r in results:
