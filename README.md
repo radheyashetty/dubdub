@@ -1,6 +1,6 @@
 # Crosspress
 
-[Play the practice crossword](https://radheyashetty.github.io/dubdub/) · [Python engine](engine) · [Tests](tests)
+[Play the news crossword](https://radheyashetty.github.io/dubdub/) · [Python engine](engine) · [Tests](tests)
 
 A news crossword experiment for three readers. The goal is for each reader to solve five or six of eight clues. The public website runs entirely in your browser. Its puzzles and replays come from recorded agent runs.
 
@@ -13,33 +13,35 @@ To run the agents from scratch use Python 3.11+ in a virtual environment. Set `G
 ```sh
 python -m pip install -r requirements.txt
 python -m pytest -q
-python -m engine.edition train
+python -m engine.calibrate train
 ```
 
-That last command collects five news days, creates the candidate banks and plays all five rounds without manual edits. Run `python -m engine.edition final` to evaluate the frozen policy on three more dates. Alternatively, `python -m engine.edition all` runs both stages in one command.
+That last command collects five news days, creates the candidate banks and plays all five rounds without manual edits. Run `python -m engine.calibrate final` to evaluate the frozen policy on three more dates. Alternatively, `python -m engine.calibrate all` runs both stages and a matched fixed-policy baseline in one command.
 
 The collector uses The Indian Express daily archive and reads publicly accessible article bodies and original timestamps. It skips short, visibly truncated, inaccessible and mismatched articles. It needs six usable stories per specialty per day. Source availability and model outputs can change. Use only content you have permission to process. The raw text, model cache and keys stay outside Git. Identical calls reuse saved results. A clean run may yield different grids. Repeating the command after an interruption reconstructs the policy from cached responses.
 
 ### What the revised creator learns
 
-Gemini Hydrogen proposes a headline or definition clue and a more specific detail clue per story. Requests batch dates for efficiency, but each answer must be present in the body of its own indexed story. The creator rejects answer leakage and treats headline answers as easy. Python searches up to 450 connected layouts, penalising duplicate stories, uneven topic coverage, excessive names and deviations from the requested number of detail clues.
+Gemini Hydrogen proposes two clues per article. The engine checks answer evidence and adds a short source excerpt with the answer blanked out. All readers can read the headline. Only specialists see the full source for an article detail.
 
-The first request is one detail clue. For every reader scoring above six add the excess. Below five subtract the shortfall. Divide that total by two, round away from zero and add it to the actual number of details, bounded to 0–7. The factor of two reflects two readers who see only the headline for a given article. No feedback from generation, human intervention or final scores updates the rule. The log records both the request and the actual clue mix. The final three puzzles share one frozen setting.
+The initial policy requests one detail clue. After each round the creator updates two Beta(1,1) success estimates from attempts, one with the passage available and one without. Empty guesses count as misses. Unattempted clues have no effect. If b clues lack context for a reader, the expected score is (8 − b) × p + b × q, using the two estimated solve rates. The policy minimises summed squared deviations from 5.5 across readers. It approximates independent solves and does not simulate early stopping.
+
+The grid search tries 900 starts per mix and enforces the count during placement. It balances details across specialties and avoids ambiguous same-length alternatives in headlines. If no valid layout appears it tries the nearest feasible count. The control repeats this search with a fixed one-detail request. Neither system uses a play to choose a grid for that day.
 
 The submitted run uses a single fixed local player for all three personas. It ranks permitted headlines and 85-word article windows by inverse-frequency term overlap. A pinned [DistilBERT question-answering model](https://huggingface.co/distilbert/distilbert-base-cased-distilled-squad) scores single-word answers of the right length in the top five passages. Each request starts with a blank grid and a fresh search index. The model gets no answer key, target, training history, or source mapping. It cannot invent a candidate outside the permitted news. The referee filters guesses against crossings and stops at 3/4/6 consecutive misses. This reader sometimes selects a related word with the wrong meaning.
 
-A clean run requests two Hydrogen calls for the training banks and two for the evaluation banks. DistilBERT downloads on first use and runs locally on CPU. The banks can be prepared ahead in separate stateless requests. The selection policy sees each training day in sequence and accesses the final banks only after it freezes. Keep the same private cache to reproduce the same results. Run `python -m engine.control` after evaluation to replay the same dates with the initial one-detail request throughout.
+A clean run requests two Hydrogen calls for the training banks and two for the evaluation banks. DistilBERT downloads on first use and runs locally on CPU. The banks can be prepared ahead in separate stateless requests. The selection policy sees each training day in sequence and accesses the final banks only after it freezes. Keep the same private cache to reproduce the same results. Run `python -m engine.calibrate control` after evaluation to replay the same dates with the initial one-detail request throughout.
 
 The first all-Gemini experiment below and a later interrupted Gemini-player trial are separate development runs. Free-tier delays led to a complete restart with the pinned local reader. Their scores never enter this run. Only the recorded files are required to review the submission.
 
-Editorial review found a duplicated article and one clue containing another answer on December 30. The released selector requires eight distinct links, rejects cross-clue spoilers, and excludes headlines referring to sexual assault. It uses the same filters across training and evaluation. The final dates never update the policy. The editorial rerun means this is not an untouched blind benchmark.
+The evaluation dates were outside the five training rounds. Earlier versions had used the same article banks, including a December 30 editorial correction. This is a repeat evaluation on a fixed split. The original detail-count experiment remains in engine/edition.py. The revised run uses the same frozen local reader, with no manual adjustments between rounds or retries selected by final scores.
 
 ### Export and validate
 
 Pass the path to the assignment's original checker. It is not redistributed here.
 
 ```sh
-python -m engine.control
+python -m engine.calibrate control
 python -m engine.publish /path/to/check_puzzle.py
 python -m pip install reportlab
 python -m engine.brief

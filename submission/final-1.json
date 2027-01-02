@@ -2,52 +2,52 @@
   "puzzle_id": "final-1",
   "news_date": "2026-12-29",
   "grid": [
-    "##SALMAN#",
-    "##W######",
-    "##I######",
-    "MANIPUR#W",
-    "##G#R#A#A",
-    "###BASTAR",
-    "####N#H#S",
-    "###KALOTI",
-    "####V#D##"
+    "###BHILAI",
+    "###E#####",
+    "##MANIPUR",
+    "#S#R##A#A",
+    "#A#D##T#T",
+    "#L####H#H",
+    "#M#TATA#O",
+    "#A####A#D",
+    "#NIEMANN#"
   ],
   "words": [
     {
       "id": "1A",
       "row": 1,
-      "col": 3,
+      "col": 4,
       "direction": "across",
-      "answer": "SALMAN",
-      "clue": "Bollywood superstar who won Maine Pyar Kiya after initially failing his first screen test",
-      "topic": "entertainment",
+      "answer": "BHILAI",
+      "clue": "Durg district municipal corporation wrested from the Congress alongside Risali in civic polls · “Birgaon in Raipur district and ___, Risali and Charoda”",
+      "topic": "current_affairs",
       "source": {
-        "title": "Was Piyush Mishra offered Salman Khan’s role in Maine Pyar Kiya? Actor says ‘it is half true’",
+        "title": "In Chhattisgarh civic polls, a mixed bag: BJP sweeps Bastar, Congress holds out in towns",
         "published_date": "2026-12-29",
-        "url": "https://indianexpress.com/article/entertainment/bollywood/was-piyush-mishra-offered-salman-khans-role-in-maine-pyar-kiya-actor-says-it-is-half-true-11025694/"
+        "url": "https://indianexpress.com/article/political-pulse/chhattisgarh-civic-poll-results-2026-bjp-congress-bastar-nagar-panchayat-11025799/"
       }
     },
     {
       "id": "1D",
       "row": 1,
-      "col": 3,
+      "col": 4,
       "direction": "down",
-      "answer": "SWING",
-      "clue": "Sideways ball movement Gujarat pacer Arzan Nagwaswalla fought to regain after elbow surgery",
+      "answer": "BEARD",
+      "clue": "Growth the champion's father refused to shave until his son became a grandmaster · “Venkatesh once grew a ___ and refused to shave”",
       "topic": "sports",
       "source": {
-        "title": "Arzan Nagwaswalla lost his swing to injury. Now, he takes first fifer since 2023",
+        "title": "Pranav Venkatesh: the making of India’s new World Rapid chess champion",
         "published_date": "2026-12-29",
-        "url": "https://indianexpress.com/article/sports/cricket/arzan-nagwaswalla-lost-swing-injury-first-fifer-2023-11026067/"
+        "url": "https://indianexpress.com/article/sports/chess/pranav-venkatesh-the-making-of-indias-new-world-rapid-chess-champion-11026030/"
       }
     },
     {
       "id": "2A",
-      "row": 4,
-      "col": 1,
+      "row": 3,
+      "col": 3,
       "direction": "across",
       "answer": "MANIPUR",
-      "clue": "State gearing up for assembly polls where Biren Singh was named campaign chairman",
+      "clue": "State gearing up for assembly polls where Biren Singh was named campaign chairman · “___ rejig before polls, BJP names new chief; Biren”",
       "topic": "current_affairs",
       "source": {
         "title": "In Manipur rejig before polls, BJP names new chief; Biren Singh back on centre stage",
@@ -57,25 +57,25 @@
     },
     {
       "id": "3D",
-      "row": 4,
-      "col": 5,
+      "row": 3,
+      "col": 7,
       "direction": "down",
-      "answer": "PRANAV",
-      "clue": "Chennai grandmaster who outpaced Praggnanandhaa to become India's newest World Rapid champion",
-      "topic": "sports",
+      "answer": "PATHAAN",
+      "clue": "Earlier blockbuster that reunited filmmaker Siddharth Anand and Shah Rukh Khan before this release · “their 2023 blockbuster ___ and Suhana Khan’s theatrical debut”",
+      "topic": "entertainment",
       "source": {
-        "title": "Pranav Venkatesh: the making of India’s new World Rapid chess champion",
+        "title": "SRK, Suhana, Baadshah throwback: What’s in King’s new promo released after Durga Puja scene row",
         "published_date": "2026-12-29",
-        "url": "https://indianexpress.com/article/sports/chess/pranav-venkatesh-the-making-of-indias-new-world-rapid-chess-champion-11026030/"
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-shah-rukh-khan-drops-new-promo-featuring-suhana-after-durga-puja-scene-row-11025878/"
       }
     },
     {
       "id": "4D",
-      "row": 4,
-      "col": 7,
+      "row": 3,
+      "col": 9,
       "direction": "down",
       "answer": "RATHOD",
-      "clue": "Vidarbha batter whose composed century against Tamil Nadu sealed top spot in his group",
+      "clue": "Vidarbha batter whose composed century against Tamil Nadu sealed top spot in his group · “stable, tweak in stance: How Yash ___ cracked white-ball”",
       "topic": "sports",
       "source": {
         "title": "Staying stable, tweak in stance: How Yash Rathod cracked white-ball code",
@@ -86,112 +86,120 @@
     {
       "id": "5D",
       "row": 4,
-      "col": 9,
+      "col": 2,
       "direction": "down",
-      "answer": "WARSI",
-      "clue": "Actor praising King as a visual spectacle while defending Shah Rukh Khan amid backlash",
+      "answer": "SALMAN",
+      "clue": "Bollywood superstar who won Maine Pyar Kiya after initially failing his first screen test · “Piyush Mishra offered ___ Khan’s role in Maine Pyar”",
       "topic": "entertainment",
       "source": {
-        "title": "‘There cannot be another SRK,’ says Arshad Warsi amid row over King’s Durga Puja scene",
+        "title": "Was Piyush Mishra offered Salman Khan’s role in Maine Pyar Kiya? Actor says ‘it is half true’",
         "published_date": "2026-12-29",
-        "url": "https://indianexpress.com/article/entertainment/bollywood/there-cannot-be-another-shah-rukh-khan-says-king-actor-arshad-warsi-11025816/"
+        "url": "https://indianexpress.com/article/entertainment/bollywood/was-piyush-mishra-offered-salman-khans-role-in-maine-pyar-kiya-actor-says-it-is-half-true-11025694/"
       }
     },
     {
       "id": "6A",
-      "row": 6,
+      "row": 7,
       "col": 4,
       "direction": "across",
-      "answer": "BASTAR",
-      "clue": "Tribal-dominated Chhattisgarh region where the ruling party swept every Nagar Panchayat contest",
-      "topic": "current_affairs",
-      "source": {
-        "title": "In Chhattisgarh civic polls, a mixed bag: BJP sweeps Bastar, Congress holds out in towns",
-        "published_date": "2026-12-29",
-        "url": "https://indianexpress.com/article/political-pulse/chhattisgarh-civic-poll-results-2026-bjp-congress-bastar-nagar-panchayat-11025799/"
-      }
-    },
-    {
-      "id": "7A",
-      "row": 8,
-      "col": 4,
-      "direction": "across",
-      "answer": "KALOTI",
-      "clue": "Charity Commissioner who warned of legal action if the trusts miss January's settlement deadline",
+      "answer": "TATA",
+      "clue": "Philanthropic group's trusts ordered by the Maharashtra Charity Commissioner to settle board disputes · “___ Trusts row: Charity Commissioner relaxes curbs on SRTT”",
       "topic": "current_affairs",
       "source": {
         "title": "Tata Trusts row: Charity Commissioner relaxes curbs on SRTT, allows meeting to appoint 3 new trustees",
         "published_date": "2026-12-29",
         "url": "https://indianexpress.com/article/business/tata-trusts-governance-dispute-noel-tata-11026005/"
       }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "NIEMANN",
+      "clue": "American chess leader who accused Magnus Carlsen of loud swearing during Tuesday's draw · “Hans ___ accuses Magnus Carlsen of ‘swearing quite loudly’”",
+      "topic": "sports",
+      "source": {
+        "title": "Hans Niemann accuses Magnus Carlsen of ‘swearing quite loudly’ in blitz draw",
+        "published_date": "2026-12-29",
+        "url": "https://indianexpress.com/article/sports/chess/hans-niemann-accuses-magnus-carlsen-of-swearing-quite-loudly-in-blitz-draw-11026105/"
+      }
     }
   ],
   "plays": [
     {
       "persona": "sports_fan",
-      "words_solved": 2,
+      "words_solved": 6,
       "attempts": [
         {
-          "word": "4D",
-          "guess": "BARODA"
-        },
-        {
-          "word": "1A",
-          "guess": "SALMAN"
-        },
-        {
-          "word": "2A",
-          "guess": "MANIPUR"
-        },
-        {
           "word": "5D",
-          "guess": "FILED"
-        },
-        {
-          "word": "3D",
-          "guess": "PIECES"
-        },
-        {
-          "word": "7A",
-          "guess": "ALLOWS"
-        }
-      ],
-      "gave_up": true
-    },
-    {
-      "persona": "entertainment_fan",
-      "words_solved": 5,
-      "attempts": [
-        {
-          "word": "3D",
-          "guess": "PRANAV"
-        },
-        {
-          "word": "1A",
           "guess": "SALMAN"
-        },
-        {
-          "word": "2A",
-          "guess": "MANIPUR"
-        },
-        {
-          "word": "5D",
-          "guess": "MUSIC"
-        },
-        {
-          "word": "1D",
-          "guess": "SWING"
         },
         {
           "word": "6A",
-          "guess": "BASTAR"
+          "guess": "TATA"
         },
         {
-          "word": "4D",
-          "guess": ""
+          "word": "2A",
+          "guess": "MANIPUR"
+        },
+        {
+          "word": "1D",
+          "guess": "BEARD"
         },
         {
           "word": "7A",
+          "guess": "NIEMANN"
+        },
+        {
+          "word": "4D",
+          "guess": "RATHOD"
+        },
+        {
+          "word": "1A",
+          "guess": "BASTAR"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "words_solved": 6,
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "NIEMANN"
+        },
+        {
+          "word": "6A",
+          "guess": "TATA"
+        },
+        {
+          "word": "2A",
+          "guess": "MANIPUR"
+        },
+        {
+          "word": "4D",
+          "guess": "RATHOD"
+        },
+        {
+          "word": "3D",
+          "guess": "PATHAAN"
+        },
+        {
+          "word": "5D",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "1A",
+          "guess": "BASTAR"
+        },
+        {
+          "word": "1D",
           "guess": ""
         }
       ],
@@ -202,35 +210,35 @@
       "words_solved": 5,
       "attempts": [
         {
-          "word": "3D",
-          "guess": "PRANAV"
-        },
-        {
-          "word": "1A",
-          "guess": "SALMAN"
+          "word": "7A",
+          "guess": "NIEMANN"
         },
         {
           "word": "5D",
-          "guess": "FILED"
-        },
-        {
-          "word": "7A",
-          "guess": "KALOTI"
-        },
-        {
-          "word": "1D",
-          "guess": "SWING"
-        },
-        {
-          "word": "6A",
-          "guess": "BASTAR"
-        },
-        {
-          "word": "2A",
-          "guess": ""
+          "guess": "SALMAN"
         },
         {
           "word": "4D",
+          "guess": "RATHOD"
+        },
+        {
+          "word": "6A",
+          "guess": "TATA"
+        },
+        {
+          "word": "2A",
+          "guess": "MANIPUR"
+        },
+        {
+          "word": "1A",
+          "guess": "DENIED"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
           "guess": ""
         }
       ],

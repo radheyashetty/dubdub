@@ -2,38 +2,38 @@
   "puzzle_id": "final-3",
   "news_date": "2027-01-01",
   "grid": [
-    "V####R###",
-    "E##STOKES",
-    "R####H###",
-    "V##F#I#D#",
-    "EXPORT#U#",
-    "N##R###B#",
-    "T#BENGAL#",
-    "A##X###I#",
-    "#####BOND"
+    "#BITHUR##",
+    "######O##",
+    "##MARSH#L",
+    "######I#O",
+    "BADMINTON",
+    "O##Y####D",
+    "N##S####O",
+    "D##A####N",
+    "#TRADING#"
   ],
   "words": [
     {
-      "id": "1D",
+      "id": "1A",
       "row": 1,
-      "col": 1,
-      "direction": "down",
-      "answer": "VERVENTA",
-      "clue": "Holdings company retaining its board nominee despite the Japanese suitor's demands",
+      "col": 2,
+      "direction": "across",
+      "answer": "BITHUR",
+      "clue": "Place where the surrendered Maratha ruler lived out his pensioned final years · “and was pensioned off to ___, where he died”",
       "topic": "current_affairs",
       "source": {
-        "title": "YES Bank deal: SMBC seeks control over all non-independent directors, RBI rule relaxation",
+        "title": "Mahars for the British, Arabs for the Peshwa: Who fought at Bhima Koregaon",
         "published_date": "2027-01-01",
-        "url": "https://indianexpress.com/article/business/yes-bank-open-offer-smbc-push-for-board-majority-rs-22-10-price-spark-governance-concerns-11029723/"
+        "url": "https://indianexpress.com/article/political-pulse/why-bhima-koregaon-draws-lakhs-of-dalits-to-200-year-old-british-era-memorial-on-january-1-11028890/"
       }
     },
     {
       "id": "2D",
       "row": 1,
-      "col": 6,
+      "col": 7,
       "direction": "down",
       "answer": "ROHIT",
-      "clue": "Indian opener preparing to play his milestone game at Eden Gardens",
+      "clue": "Indian opener preparing to play his milestone game at Eden Gardens · “___ returns to Eden to complete a love story”",
       "topic": "sports",
       "source": {
         "title": "Rohit returns to Eden to complete a love story",
@@ -43,11 +43,11 @@
     },
     {
       "id": "3A",
-      "row": 2,
-      "col": 4,
+      "row": 3,
+      "col": 3,
       "direction": "across",
-      "answer": "STOKES",
-      "clue": "Kolkata Knight Riders skipper defending rival league spending on overseas stars",
+      "answer": "MARSH",
+      "clue": "Retired league star who signed a lucrative deal with Hyderabad Kingsmen · “Australia’s T20I captain Mitchell ___ retired from the IPL”",
       "topic": "sports",
       "source": {
         "title": "‘To pull them away from IPL…’: Why Ben Stokes doesn’t mind PSL’s ‘poach’ approach",
@@ -57,110 +57,110 @@
     },
     {
       "id": "4D",
-      "row": 4,
-      "col": 4,
+      "row": 3,
+      "col": 9,
       "direction": "down",
-      "answer": "FOREX",
-      "clue": "Currency reserves boosted through a special central bank swap facility",
-      "topic": "current_affairs",
+      "answer": "LONDON",
+      "clue": "City where Zaryab lived with Zaamil before being abandoned as supposedly immoral · “Zaryab for loving Zaamil, living with him in ___”",
+      "topic": "entertainment",
       "source": {
-        "title": "RBI swap scheme draws $166.88 bn in forex inflows, FCNR(B) deposits contribute 80%",
+        "title": "Dar-e-Nijaat and the beauty of Umera Ahmed’s layered storytelling",
         "published_date": "2027-01-01",
-        "url": "https://indianexpress.com/article/business/rbi-swap-scheme-draws-billion-in-forex-inflows-fcnrb-deposits-contribute-80-11029733/"
+        "url": "https://indianexpress.com/article/entertainment/television/dar-e-nijaat-and-the-beauty-of-umera-ahmeds-layered-storytelling-11028367/"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 5,
+      "col": 1,
+      "direction": "across",
+      "answer": "BADMINTON",
+      "clue": "Racket sport celebrating a long-running junior ranking tournament in Hyderabad · “makes Krishna Khaitan ___ tournament special’ – Pullela Gopichand”",
+      "topic": "sports",
+      "source": {
+        "title": "‘Continuity for over 30 years makes Krishna Khaitan badminton tournament special’ – Pullela Gopichand",
+        "published_date": "2027-01-01",
+        "url": "https://indianexpress.com/article/sports/badminton/krishna-khaitan-badminton-tournament-gopichand-hyderabad-legacy-11029720/"
       }
     },
     {
       "id": "5D",
-      "row": 4,
-      "col": 8,
-      "direction": "down",
-      "answer": "DUBLIN",
-      "clue": "Location where the actor reportedly met Iulia while shooting Ek Tha Tiger",
-      "topic": "entertainment",
-      "source": {
-        "title": "Salman Khan’s New Year photo with mystery woman sparks fresh romance rumours",
-        "published_date": "2027-01-01",
-        "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khans-new-year-photo-with-mystery-woman-sparks-fresh-romance-rumours-11029566/"
-      }
-    },
-    {
-      "id": "6A",
       "row": 5,
       "col": 1,
-      "direction": "across",
-      "answer": "EXPORT",
-      "clue": "Outward trade sector awaiting a revamped tax-remission scheme for smaller firms",
-      "topic": "current_affairs",
-      "source": {
-        "title": "India’s export incentives could see overhaul to give small firms a bigger share",
-        "published_date": "2027-01-01",
-        "url": "https://indianexpress.com/article/business/government-export-incentive-schemes-fiscal-compliance-flaws-11029046/"
-      }
-    },
-    {
-      "id": "7A",
-      "row": 7,
-      "col": 3,
-      "direction": "across",
-      "answer": "BENGAL",
-      "clue": "State whose ruling national party unit is split over former Trinamool legislators",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Trinamool rebel MPs voted with BJP, now push for ministry. Bengal BJP split",
-        "published_date": "2027-01-01",
-        "url": "https://indianexpress.com/article/political-pulse/friends-in-delhi-not-so-in-bengal-the-curious-case-of-bjp-ncpi-relationship-11028829/"
-      }
-    },
-    {
-      "id": "8A",
-      "row": 9,
-      "col": 6,
-      "direction": "across",
+      "direction": "down",
       "answer": "BOND",
-      "clue": "Iconic British spy to be directed by Denis Villeneuve with a new actor",
+      "clue": "Iconic British spy to be directed by Denis Villeneuve with a new actor · “directing Robert Pattinson’s James ___ film: ‘Won’t bring me”",
       "topic": "entertainment",
       "source": {
         "title": "Denis Villeneuve on directing Robert Pattinson’s James Bond film: ‘Won’t bring me awards or glory’",
         "published_date": "2027-01-01",
         "url": "https://indianexpress.com/article/entertainment/hollywood/denis-villeneuve-on-directing-james-bond-film-starring-robert-pattinson-11029516/"
       }
+    },
+    {
+      "id": "6D",
+      "row": 5,
+      "col": 4,
+      "direction": "down",
+      "answer": "MYSAA",
+      "clue": "Tribal action drama starring Rashmika Mandanna that fails to deliver thrills · “___ movie review: Rashmika Mandanna’s action film is a”",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mysaa movie review: Rashmika Mandanna’s action film is a snoozefest",
+        "published_date": "2027-01-01",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/mysaa-review-rashmika-mandanna-film-is-a-snoozefest-11029423/"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "TRADING",
+      "clue": "Market session that began in the red on the year's opening day · “400 points, Nifty down 0.43% on first ___ day”",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sensex falls 400 points, Nifty down 0.43% on first trading day of 2027",
+        "published_date": "2027-01-01",
+        "url": "https://indianexpress.com/article/business/stock-market-sensex-falls-400-points-nifty-down-0-43-on-first-trading-day-january-1-2027-11029114/"
+      }
     }
   ],
   "plays": [
     {
       "persona": "sports_fan",
-      "words_solved": 4,
+      "words_solved": 6,
       "attempts": [
         {
-          "word": "3A",
-          "guess": "BETTER"
-        },
-        {
-          "word": "2D",
-          "guess": "KNOCK"
-        },
-        {
-          "word": "7A",
-          "guess": "BENGAL"
-        },
-        {
-          "word": "6A",
-          "guess": "EXPORT"
-        },
-        {
-          "word": "8A",
+          "word": "5D",
           "guess": "BOND"
         },
         {
+          "word": "6D",
+          "guess": "MYSAA"
+        },
+        {
+          "word": "2D",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "5A",
+          "guess": "BADMINTON"
+        },
+        {
+          "word": "3A",
+          "guess": "MARSH"
+        },
+        {
+          "word": "7A",
+          "guess": "TRADING"
+        },
+        {
+          "word": "1A",
+          "guess": "JUNIOR"
+        },
+        {
           "word": "4D",
-          "guess": "FOREX"
-        },
-        {
-          "word": "1D",
-          "guess": ""
-        },
-        {
-          "word": "5D",
           "guess": ""
         }
       ],
@@ -168,77 +168,77 @@
     },
     {
       "persona": "entertainment_fan",
-      "words_solved": 4,
+      "words_solved": 6,
       "attempts": [
         {
-          "word": "5D",
-          "guess": "DUBLIN"
-        },
-        {
-          "word": "7A",
-          "guess": "BENGAL"
+          "word": "5A",
+          "guess": "BADMINTON"
         },
         {
           "word": "2D",
-          "guess": "STORY"
+          "guess": "ROHIT"
         },
         {
-          "word": "6A",
-          "guess": "EXPORT"
+          "word": "5D",
+          "guess": "BOND"
         },
         {
-          "word": "8A",
-          "guess": "WANT"
+          "word": "6D",
+          "guess": "MYSAA"
         },
         {
           "word": "4D",
-          "guess": "FOREX"
+          "guess": "LONDON"
         },
         {
           "word": "3A",
-          "guess": "SANITY"
+          "guess": "POACH"
         },
         {
-          "word": "1D",
-          "guess": "VIOLENCE"
+          "word": "7A",
+          "guess": "TRADING"
+        },
+        {
+          "word": "1A",
+          "guess": "SISTER"
         }
       ],
       "gave_up": false
     },
     {
       "persona": "current_affairs_fan",
-      "words_solved": 2,
+      "words_solved": 5,
       "attempts": [
         {
-          "word": "6A",
-          "guess": "FISCAL"
-        },
-        {
-          "word": "4D",
-          "guess": "BANKS"
-        },
-        {
-          "word": "2D",
-          "guess": "STORY"
-        },
-        {
-          "word": "7A",
-          "guess": "BENGAL"
-        },
-        {
-          "word": "8A",
+          "word": "5D",
           "guess": "BOND"
         },
         {
-          "word": "1D",
-          "guess": "ARTICLES"
+          "word": "2D",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "7A",
+          "guess": "RENEWED"
+        },
+        {
+          "word": "5A",
+          "guess": "BADMINTON"
+        },
+        {
+          "word": "6D",
+          "guess": "MYSAA"
+        },
+        {
+          "word": "1A",
+          "guess": "BITHUR"
         },
         {
           "word": "3A",
-          "guess": "FRIDAY"
+          "guess": "POACH"
         },
         {
-          "word": "5D",
+          "word": "4D",
           "guess": ""
         }
       ],

@@ -2,66 +2,66 @@
   "puzzle_id": "final-2",
   "news_date": "2026-12-30",
   "grid": [
-    "####K###A",
-    "#NEPOTISM",
-    "####F###E",
-    "##B#F#C#T",
-    "#GUKESH#H",
-    "##Z#E#O#I",
-    "##I###P##",
-    "#GOLD#R##",
-    "##S##WANG"
+    "##D#A####",
+    "##I#N#K#D",
+    "W#L#T#H#I",
+    "AJITH#A#O",
+    "N#P#R#N#G",
+    "G##GOLD#E",
+    "####P#U#N",
+    "####I#R#E",
+    "##ARCHIES"
   ],
   "words": [
     {
       "id": "1D",
       "row": 1,
-      "col": 5,
+      "col": 3,
       "direction": "down",
-      "answer": "KOFFEE",
-      "clue": "Long-running Karan Johar chat show wrapping its ninth season with a celebratory honours episode",
-      "topic": "entertainment",
+      "answer": "DILIP",
+      "clue": "Ex-selector Vengsarkar who told Mumbai Mirror that benching Jaiswal harms Indian cricket · “Former Indian cricketer and selector ___ Vengsarkar said no”",
+      "topic": "sports",
       "source": {
-        "title": "Koffee With Karan’s Koffee Awards: Shah Rukh Khan wins despite being a no-show",
+        "title": "‘Very hard to ignore him’: Former Indian selector on Yashasvi Jaiswal",
         "published_date": "2026-12-30",
-        "url": "https://indianexpress.com/article/entertainment/web-series/koffee-with-karan-koffee-awards-winners-list-shah-rukh-khan-ravi-kishan-ibrahim-ali-khan-kareena-kapoor-11027359/"
+        "url": "https://indianexpress.com/article/sports/cricket/dilip-vengsarkar-backs-yashasvi-jaiswal-2027-world-cup-vijay-hazare-trophy-11027124/"
       }
     },
     {
       "id": "2D",
       "row": 1,
-      "col": 9,
+      "col": 5,
       "direction": "down",
-      "answer": "AMETHI",
-      "clue": "District whose Gauriganj seat the Samajwadi Party offered despite its MLA's expulsion",
+      "answer": "ANTHROPIC",
+      "clue": "Artificial intelligence firm ending its zero-data retention pledge for developer interface customers · “___ drops zero-data retention guarantee for select Claude users”",
       "topic": "current_affairs",
       "source": {
-        "title": "‘A joke’: Congress leaders dismiss Samajwadi Party’s offer of 44 seats for UP polls",
+        "title": "Anthropic drops zero-data retention guarantee for select Claude users: Report",
         "published_date": "2026-12-30",
-        "url": "https://indianexpress.com/article/political-pulse/up-alliance-on-brink-samajwadi-party-offers-50-seats-congress-rejects-akhilesh-yadav-priyanka-gandhi-talks-11027242/"
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-claude-data-retention-policy-update-report-11027123/"
       }
     },
     {
-      "id": "3A",
+      "id": "3D",
       "row": 2,
-      "col": 2,
-      "direction": "across",
-      "answer": "NEPOTISM",
-      "clue": "Industry favouritism charge levelled by Kangana Ranaut that Karan Johar refused to edit out",
-      "topic": "entertainment",
+      "col": 7,
+      "direction": "down",
+      "answer": "KHANDURI",
+      "clue": "Uttarakhand Assembly Speaker named to head the ruling party's upcoming election campaign committee · “Uttarakhand polls, appoints Ritu ___ as campaign panel head”",
+      "topic": "current_affairs",
       "source": {
-        "title": "Karan Johar had the option to remove Kangana Ranaut’s ‘nepotism’ remark, chose not to",
+        "title": "BJP’s big women push for Uttarakhand polls, appoints Ritu Khanduri as campaign panel head",
         "published_date": "2026-12-30",
-        "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-kangana-ranaut-nepotim-remark-koffee-with-karan-option-to-remove-it-11027351/"
+        "url": "https://indianexpress.com/article/political-pulse/bjp-women-push-for-uttarakhand-polls-ritu-khanduri-campaign-panel-head-11027053/"
       }
     },
     {
       "id": "4D",
-      "row": 4,
-      "col": 3,
+      "row": 2,
+      "col": 9,
       "direction": "down",
-      "answer": "BUZIOS",
-      "clue": "Rio de Janeiro resort town off which the fatal speedboat collision occurred",
+      "answer": "DIOGENES",
+      "clue": "Santos goalkeeper missing at sea after a fatal speedboat accident off Brazil · “Neymar’s teammate ___ goes missing after fatal boat accident”",
       "topic": "sports",
       "source": {
         "title": "Neymar’s teammate Diogenes goes missing after fatal boat accident kills his mother, son",
@@ -71,39 +71,39 @@
     },
     {
       "id": "5D",
-      "row": 4,
-      "col": 7,
+      "row": 3,
+      "col": 1,
       "direction": "down",
-      "answer": "CHOPRA",
-      "clue": "Retired opener Aakash who spoke on Crex Live about Virat Kohli's century chase",
-      "topic": "sports",
+      "answer": "WANG",
+      "clue": "Meta artificial intelligence chief apologising after predicting tech giants could drain the economy · “Meta’s Alexandr ___ apologises after warning AI giants could”",
+      "topic": "current_affairs",
       "source": {
-        "title": "Can Virat Kohli reach 100 hundreds? Not if he retires after 2027 World Cup, says former India opener",
+        "title": "Meta’s Alexandr Wang apologises after warning AI giants could ‘hollow out’ economy",
         "published_date": "2026-12-30",
-        "url": "https://indianexpress.com/article/sports/cricket/virat-kohli-100-centuries-hundreds-sachin-tendulkar-2027-world-cup-retirement-11027042/"
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/meta-alexandr-wang-apology-controversial-ai-remarks-11027303/"
       }
     },
     {
       "id": "6A",
-      "row": 5,
-      "col": 2,
+      "row": 4,
+      "col": 1,
       "direction": "across",
-      "answer": "GUKESH",
-      "clue": "Indian grandmaster praised as classy by the new world chess champion Javokhir Sindarov",
-      "topic": "sports",
+      "answer": "AJITH",
+      "clue": "Actor and endurance racer spotlighted in the personal documentary trailer for Gladiators · “___ Kumar’s Gladiator trailer shows car catching fire, wife”",
+      "topic": "entertainment",
       "source": {
-        "title": "Javokhir Sindarov: ‘Gukesh is truly classy… Magnus often looked down on lot of people’",
+        "title": "Ajith Kumar’s Gladiator trailer shows car catching fire, wife Shalini on race-day nerves",
         "published_date": "2026-12-30",
-        "url": "https://indianexpress.com/article/sports/chess/javokhir-sindarov-gukesh-truly-classy-magnus-looked-down-people-11027427/"
+        "url": "https://indianexpress.com/article/entertainment/tamil/ajith-kumars-gladiator-trailer-shows-car-catching-fire-wife-shalini-on-race-day-nerves-11027132/"
       }
     },
     {
       "id": "7A",
-      "row": 8,
-      "col": 2,
+      "row": 6,
+      "col": 4,
       "direction": "across",
       "answer": "GOLD",
-      "clue": "Collateral behind consumption loans showing surging delinquencies among non-banking lenders in the report",
+      "clue": "Collateral behind consumption loans showing surging delinquencies among non-banking lenders in the report · “non-performing asset ratio of NBFCs’ ___ loan portfolios nearly”",
       "topic": "current_affairs",
       "source": {
         "title": "Cyber threats, AI-driven attacks pose fresh risks to financial stability: RBI",
@@ -114,15 +114,15 @@
     {
       "id": "8A",
       "row": 9,
-      "col": 6,
+      "col": 3,
       "direction": "across",
-      "answer": "WANG",
-      "clue": "Meta artificial intelligence chief apologising after predicting tech giants could drain the economy",
-      "topic": "current_affairs",
+      "answer": "ARCHIES",
+      "clue": "Earlier streaming feature in which Suhana Khan debuted before starring in King · “in The ___, but that film released on Netflix”",
+      "topic": "entertainment",
       "source": {
-        "title": "Meta’s Alexandr Wang apologises after warning AI giants could ‘hollow out’ economy",
+        "title": "Rs 72k shoes, Rs 41k T-shirt: Amid King’s mediocre run, Aryan Khan’s brand sells out in 24 hours",
         "published_date": "2026-12-30",
-        "url": "https://indianexpress.com/article/technology/artificial-intelligence/meta-alexandr-wang-apology-controversial-ai-remarks-11027303/"
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-mediocre-run-shah-rukh-khan-aryan-brand-rs-72000-shoes-rs-41000-tshirt-24-hours-11027186/"
       }
     }
   ],
@@ -132,35 +132,35 @@
       "words_solved": 5,
       "attempts": [
         {
-          "word": "6A",
-          "guess": "GUKESH"
-        },
-        {
-          "word": "3A",
-          "guess": "NEPOTISM"
+          "word": "2D",
+          "guess": "ANTHROPIC"
         },
         {
           "word": "5D",
-          "guess": "CHOPRA"
-        },
-        {
-          "word": "8A",
           "guess": "WANG"
         },
         {
-          "word": "4D",
-          "guess": "BUZIOS"
+          "word": "6A",
+          "guess": "AJITH"
         },
         {
-          "word": "7A",
-          "guess": "FORM"
+          "word": "4D",
+          "guess": "DIOGENES"
+        },
+        {
+          "word": "3D",
+          "guess": "KHANDURI"
         },
         {
           "word": "1D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "7A",
           "guess": ""
         },
         {
-          "word": "2D",
+          "word": "8A",
           "guess": ""
         }
       ],
@@ -168,73 +168,77 @@
     },
     {
       "persona": "entertainment_fan",
-      "words_solved": 3,
+      "words_solved": 6,
       "attempts": [
         {
-          "word": "6A",
-          "guess": "GUKESH"
+          "word": "2D",
+          "guess": "ANTHROPIC"
         },
         {
-          "word": "8A",
+          "word": "5D",
           "guess": "WANG"
         },
         {
-          "word": "3A",
-          "guess": "NEPOTISM"
+          "word": "4D",
+          "guess": "DIOGENES"
         },
         {
-          "word": "7A",
-          "guess": "ZERO"
+          "word": "3D",
+          "guess": "KHANDURI"
+        },
+        {
+          "word": "6A",
+          "guess": "AJITH"
+        },
+        {
+          "word": "8A",
+          "guess": "ARCHIES"
         },
         {
           "word": "1D",
           "guess": ""
         },
         {
-          "word": "2D",
-          "guess": ""
-        },
-        {
-          "word": "4D",
+          "word": "7A",
           "guess": ""
         }
       ],
-      "gave_up": true
+      "gave_up": false
     },
     {
       "persona": "current_affairs_fan",
-      "words_solved": 3,
+      "words_solved": 5,
       "attempts": [
         {
+          "word": "4D",
+          "guess": "DIOGENES"
+        },
+        {
+          "word": "2D",
+          "guess": "ANTHROPIC"
+        },
+        {
           "word": "6A",
-          "guess": "GUKESH"
+          "guess": "AJITH"
         },
         {
-          "word": "3A",
-          "guess": "NEPOTISM"
-        },
-        {
-          "word": "8A",
-          "guess": "WILL"
+          "word": "5D",
+          "guess": "WANG"
         },
         {
           "word": "7A",
           "guess": "ROSE"
         },
         {
-          "word": "2D",
-          "guess": "AMETHI"
+          "word": "3D",
+          "guess": "KHANDURI"
         },
         {
           "word": "1D",
           "guess": ""
         },
         {
-          "word": "4D",
-          "guess": ""
-        },
-        {
-          "word": "5D",
+          "word": "8A",
           "guess": ""
         }
       ],

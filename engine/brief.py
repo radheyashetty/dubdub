@@ -6,7 +6,7 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.pdfgen.canvas import Canvas
 from reportlab.platypus import Paragraph
 from .run import read
-from .edition import ROOT, LIMIT
+from .calibrate import ROOT, LIMIT
 
 INK = "#173438"
 ACCENT = "#A33F23"
@@ -46,16 +46,15 @@ def render(destination, training, evaluation, baseline):
     text(43, 90, "Can three readers teach a crossword?", 30, "Times-Bold")
     y = paragraph(104, "I aimed for five or six correct answers out of eight per reader. "
                   "A perfect score signals that the puzzle is too easy. I used five news days "
-                  "to train the creator, then froze its policy for three new dates.")
+                  "to train the creator, then froze its policy for three other dates.")
     text(43, y+28, "What changed", 17, "Times-Bold")
-    y = paragraph(y+37, "My first creator estimated difficulty from headline visibility and topic access. "
-                  "It changed the grid twice but all 15 plays scored eight. A definition like "
-                  "‘on-field official’ made the news almost optional. I replaced that ranking rule "
-                  "with a count of clues that ask for a specific detail inside an article.")
-    y = paragraph(y+7, "The revised creator starts with one detail clue. Each score above six adds pressure "
-                  "to increase the count, and each score below five does the reverse. I divide the summed "
-                  "deviation by two because the two non-specialists see only the headline. Only gameplay "
-                  "changes the next request. The grid search also rewards varied sources and topics.")
+    y = paragraph(y+37, "My first rule reacted to total scores. It kept requesting easier clues even when "
+                  "the grid could not fit them. I added short excerpts with the answer blanked out and made "
+                  "the clue mix a placement constraint. Every reader gets headlines and one specialty in full.")
+    y = paragraph(y+7, "The creator starts with one article detail. After each round it updates two Bayesian "
+                  "solve rates from attempts with and without access to the original passage. Skipped clues do "
+                  "not count. It balances details across topics and picks the mix that predicts scores closest "
+                  "to 5.5. Only the five training rounds drive the updates.")
     y += 29
     text(43,y,"Eight days of play",17,"Times-Bold")
     text(351,y-1,"Shaded scores meet the target",9,"Helvetica-Oblique")
@@ -77,21 +76,22 @@ def render(destination, training, evaluation, baseline):
                 c.setFillColor(HexColor(MINT))
                 c.rect(x-7,height-y-3,21,14,stroke=0,fill=1)
             text(x,y,score,10,"Helvetica-Bold")
-        text(cols[5],y,"Training" if i<5 else "Unseen",9)
+        text(cols[5],y,"Training" if i<5 else "Final",9)
     rule(y+7)
     hit = lambda rows: sum(r["hits"] for r in rows)
-    y = paragraph(y+17, f'<b>{hit(training)}/15 training plays and {hit(evaluation)}/9 unseen plays met the target.</b> '
-                  f'Keeping the original one-detail request on those same days scored {hit(baseline[:5])}/15 and {hit(baseline[5:])}/9. '
-                  f'The frozen rule requested {training[-1]["next_details"]} details, but the search still selected '
-                  'the same three grids as the baseline. There was no gain on unseen days.')
+    a, b = training[-1]["after"].values()
+    y = paragraph(y+17, f'<b>{hit(training)}/15 training plays and {hit(evaluation)}/9 final plays met the target.</b> '
+                  f'The same reader and clue bank with a fixed one-detail request scored {hit(baseline[:5])}/15 and {hit(baseline[5:])}/9. '
+                  f'Estimated solve rates were {a[0]/sum(a):.0%} with the passage and {b[0]/sum(b):.0%} without. '
+                  f'The creator froze at {training[-1]["next_details"]} detail clues per puzzle.')
     text(43,y+26,"Engineering choices and limits",17,"Times-Bold")
     y = paragraph(y+35, "I used The Indian Express archive for dated articles, Gemini Hydrogen for clue candidates "
                   "and Python backtracking for legal intersections. I rejected fine-tuning because five puzzles "
                   "provide at most 120 attempts. A simple rule makes each change easy to audit.")
-    y = paragraph(y+7, "After a Gemini quota delay I restarted with a fixed local DistilBERT reader. It ranks "
-                  "permitted passages and filters guesses using crossings. It cannot recall unlisted words. "
-                  "Review found a duplicate story and an answer in another clue on Dec 30. I reran selection "
-                  "with editorial filters and the same policy. Treat this as a reviewed evaluation.")
+    y = paragraph(y+7, "The fixed DistilBERT reader ranks permitted passages and filters candidates by crossing letters. "
+                  "Unlike a person it cannot recall words outside its reading material. Earlier prototypes used "
+                  "these same evaluation dates. This repeat test measures the effect of learning on this split, "
+                  "not reliability for future readers or dates.")
     if y>height-55:
         raise ValueError(f"Report overflow at {y}")
     rule(height-44)

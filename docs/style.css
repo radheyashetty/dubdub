@@ -20,6 +20,8 @@ button:hover{background:#e4ede6}
 .game{display:grid;grid-template-columns:1.06fr 1fr;gap:5%}
 .strip{min-height:68px;background:var(--mint);margin-bottom:10px;font-weight:600}
 .strip button{font:30px Georgia;border:0}
+.strip:has(#active:not(:empty)){padding:9px 0;min-height:136px}
+#active{overflow-wrap:anywhere}
 #grid{display:grid;grid-template-columns:repeat(9,1fr);background:var(--ink);gap:1px;border:2px solid var(--ink);aspect-ratio:1}
 #grid label{position:relative;min-width:0;min-height:0}
 input{position:absolute;width:100%;height:100%;border:0;border-radius:0;text-align:center;font:600 clamp(18px,3vw,30px) system-ui;color:inherit;background:#fffefa;caret-color:transparent;padding:4px 0 0}
@@ -63,6 +65,7 @@ td:first-child,th:first-child{text-align:left;white-space:nowrap}
 .divider{border-top:3px solid}
 .columns h3{margin:0 0 6px;color:var(--accent)}
 @media(max-width:740px){
+  .strip:has(#active:not(:empty)){min-height:148px}
   .replay,.columns{grid-template-columns:1fr;gap:14px}
   #mini{max-width:260px}header nav{gap:9px}header nav a{font-size:12px}
   td,th{padding:7px 4px;font-size:13px}.tools{gap:4px}.tools .actions{gap:5px}

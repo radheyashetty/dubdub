@@ -1,4 +1,4 @@
-"""Validate and export the recorded second experiment without network requests."""
+"""Validate and export the calibrated experiment without network requests."""
 import argparse
 import json
 from pathlib import Path
@@ -6,13 +6,15 @@ import shutil
 import subprocess
 import sys
 
-from .edition import TRAIN, FINAL, ROOT, LIMIT, MODELS, adapt, distance, editorial_ok, read, save
+from .edition import TRAIN, FINAL, LIMIT, MODELS, distance, editorial_ok, read, save
+from .calibrate import ROOT, initial, update, budget as detail_count
 
 
 def verify(log, results, root):
     if [r["day"] for r in log] != TRAIN or [r["day"] for r in results] != FINAL:
         raise ValueError("Dates do not match the experiment")
-    budget = 1
+    state = initial()
+    budget = detail_count(state)
     for i, r in enumerate(log+results):
         stage = "train" if i < len(log) else "final"
         number = i+1 if stage == "train" else i+1-len(log)
@@ -28,7 +30,12 @@ def verify(log, results, root):
                 or sum(distance(s)==0 for s in scores.values()) != r["hits"]):
             raise ValueError("Scores do not match in "+name)
         if stage == "train":
-            budget = adapt(len(r["details"]), scores.values())
+            if r["before"] != state:
+                raise ValueError("Incorrect prior counts for "+name)
+            state = update(state,puzzle,r["details"])
+            if r["after"] != state:
+                raise ValueError("Incorrect posterior counts for "+name)
+            budget = detail_count(state)
             if budget != r["next_details"]:
                 raise ValueError("Invalid update in "+name)
         if any(not w["source"]["url"].startswith("https://indianexpress.com/article/")
@@ -61,13 +68,17 @@ def export(checker, root=ROOT):
     save(target / "improvement_log.json", log)
     lines = ["# Crosspress improvement log",
              "Five training days · Gemini Hydrogen clue generation · fixed DistilBERT player",
-             "Each clue marked as a detail asks about information from inside an article. "
-             "The creator starts with one such clue. It adds the signed differences outside "
-             "the 5–6 band, divides by two, rounds away from zero and adds that change to "
-             "the actual detail count. The next request stays between zero and seven."]
+             "The creator starts with one article-detail clue. It learns separate solve rates "
+             "for readers who can see the original passage and those who only see the headline "
+             "for a body detail. Each group starts with one success and one miss. Only actual "
+             "attempts count. The next mix minimises squared forecast error around 5.5 solves "
+             "per reader, assuming an even distribution of details across specialties."]
     for i, r in enumerate(log, 1):
         scores = " · ".join(f'{who.replace("_"," ")} {n}/8' for who,n in r["scores"].items())
+        p,q = (r["after"][k] for k in ("context","headline_only"))
         lines += [f'## Round {i} · {r["day"]}', scores,
+                  f'Estimated solve rate with passage {p[0]/sum(p):.1%} · '
+                  f'without passage {q[0]/sum(q):.1%}.',
                   f'Detail clues requested {r["requested"]}/8 · placed {len(r["details"])}/8 '
                   f'({", ".join(r["details"]) or "none"}) · next request {r["next_details"]}/8.']
     lines += [f"## Frozen evaluation · {budget} detail clues requested per puzzle",

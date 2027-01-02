@@ -58,7 +58,8 @@ for (const dir of ["across","down"]) {
     const btn = document.createElement("button");
     const number = document.createElement("b");
     number.textContent = w.id.slice(0,-1);
-    btn.append(number, w.clue + " (" + w.answer.length + ")");
+    btn.append(number, w.clue.split(" · “")[0] + " (" + w.answer.length + ")");
+    btn.setAttribute("aria-label", w.id+" "+w.clue+" ("+w.answer.length+")");
     btn.onclick = () => choose(w);
     w.btn = btn;
     $("clues").append(btn);

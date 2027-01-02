@@ -88,6 +88,6 @@ for(const row of archive.rows) {
 const hits=rows=>rows.reduce((sum,r)=>sum+r.hits,0);
 $("finding").textContent="With the adaptive creator, "+
   hits(archive.rows.slice(0,5))+" of 15 training plays and "+hits(archive.rows.slice(5))+
-  " of 9 unseen plays landed on target. The same readers with a fixed one-detail request scored "+
+  " of 9 final plays landed on target. The same readers with a fixed one-detail request scored "+
   hits(archive.baseline.slice(0,5))+" of 15 and "+hits(archive.baseline.slice(5))+" of 9 respectively. "+
   (archive.baseline.slice(5).every(r=>r.same_grid)?"The two policies chose identical final grids.":"");

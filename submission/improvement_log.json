@@ -4,38 +4,87 @@
     "puzzle_id": "train-1",
     "requested": 1,
     "details": [
-      "5A"
+      "2D"
     ],
     "scores": {
-      "sports_fan": 6,
-      "entertainment_fan": 5,
-      "current_affairs_fan": 4
+      "sports_fan": 8,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 7
     },
-    "hits": 2,
-    "gap": 0.3333333333333333,
-    "next_details": 0
+    "hits": 0,
+    "gap": 1.3333333333333333,
+    "before": {
+      "context": [
+        1,
+        1
+      ],
+      "headline_only": [
+        1,
+        1
+      ]
+    },
+    "after": {
+      "context": [
+        23,
+        1
+      ],
+      "headline_only": [
+        1,
+        3
+      ]
+    },
+    "next_details": 5
   },
   {
     "day": "2026-12-25",
     "puzzle_id": "train-2",
-    "requested": 0,
+    "requested": 5,
     "details": [
-      "8A"
+      "1A",
+      "2D",
+      "3D",
+      "4A",
+      "7A"
     ],
     "scores": {
-      "sports_fan": 0,
-      "entertainment_fan": 2,
-      "current_affairs_fan": 0
+      "sports_fan": 5,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 5
     },
-    "hits": 0,
-    "gap": 4.333333333333333,
-    "next_details": 0
+    "hits": 2,
+    "gap": 0.3333333333333333,
+    "before": {
+      "context": [
+        23,
+        1
+      ],
+      "headline_only": [
+        1,
+        3
+      ]
+    },
+    "after": {
+      "context": [
+        37,
+        1
+      ],
+      "headline_only": [
+        1,
+        13
+      ]
+    },
+    "next_details": 4
   },
   {
     "day": "2026-12-26",
     "puzzle_id": "train-3",
-    "requested": 0,
-    "details": [],
+    "requested": 4,
+    "details": [
+      "1D",
+      "6A",
+      "7A",
+      "8A"
+    ],
     "scores": {
       "sports_fan": 5,
       "entertainment_fan": 6,
@@ -43,39 +92,104 @@
     },
     "hits": 3,
     "gap": 0.0,
-    "next_details": 0
+    "before": {
+      "context": [
+        37,
+        1
+      ],
+      "headline_only": [
+        1,
+        13
+      ]
+    },
+    "after": {
+      "context": [
+        53,
+        1
+      ],
+      "headline_only": [
+        1,
+        21
+      ]
+    },
+    "next_details": 4
   },
   {
     "day": "2026-12-27",
     "puzzle_id": "train-4",
-    "requested": 0,
+    "requested": 4,
     "details": [
+      "1D",
+      "4A",
       "5D",
-      "6D"
+      "7A"
     ],
     "scores": {
-      "sports_fan": 1,
+      "sports_fan": 6,
       "entertainment_fan": 5,
-      "current_affairs_fan": 3
+      "current_affairs_fan": 5
     },
-    "hits": 1,
-    "gap": 2.0,
-    "next_details": 0
+    "hits": 3,
+    "gap": 0.0,
+    "before": {
+      "context": [
+        53,
+        1
+      ],
+      "headline_only": [
+        1,
+        21
+      ]
+    },
+    "after": {
+      "context": [
+        69,
+        1
+      ],
+      "headline_only": [
+        1,
+        29
+      ]
+    },
+    "next_details": 4
   },
   {
     "day": "2026-12-28",
     "puzzle_id": "train-5",
-    "requested": 0,
+    "requested": 4,
     "details": [
-      "5D"
+      "2D",
+      "3D",
+      "4D",
+      "7A"
     ],
     "scores": {
       "sports_fan": 4,
-      "entertainment_fan": 3,
-      "current_affairs_fan": 4
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
     },
-    "hits": 0,
-    "gap": 1.3333333333333333,
-    "next_details": 0
+    "hits": 2,
+    "gap": 0.3333333333333333,
+    "before": {
+      "context": [
+        69,
+        1
+      ],
+      "headline_only": [
+        1,
+        29
+      ]
+    },
+    "after": {
+      "context": [
+        84,
+        2
+      ],
+      "headline_only": [
+        1,
+        36
+      ]
+    },
+    "next_details": 3
   }
 ]
